@@ -6,5 +6,12 @@
   "scripts": {
     "start": "node server.js",
     "check": "node --check server.js && node --check Simeon.js"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/prompt-sync": "^4.2.3"
   }
 }
